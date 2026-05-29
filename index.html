@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Project</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            height: 100vh;
+            padding: 20px;
+            background-color: rgb(206, 203, 203);
+            align-items: center;
+
+        }
+
+        .container {
+            width: 900px;
+            min-height: 520px;
+            background: #efff;
+            border-radius: 10px;
+            display: flex;
+            box-shadow: 100px 100px 100px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            position: relative;
+        }
+
+        #toggle {
+            display: none;
+        }
+
+        .left {
+            width: 53%;
+            padding: 60px 50px;
+            transition: 0.5s;
+        }
+
+        .left h2 {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .input-box {
+            margin-bottom: 18px;
+            width: 100%;
+        }
+
+        .input-box label {
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .input-box input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 7px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 14px;
+            background-color: #0071E3;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .toggle-text {
+            font-size: 14px;
+            color: #black;
+        }
+
+        .toggle-text label {
+            color: #0071E3;
+            cursor: pointer;
+        }
+
+        .right {
+            width: 48%;
+            background: black;
+            color: white;
+            padding: 160px 100px;
+            clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%);
+        }
+
+        .right h1 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .register-form {
+            display: none;
+        }
+
+        #toggle:checked~.container .login-form {
+            display: none;
+        }
+
+        #toggle:checked~.container .register-form {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <input type="checkbox" id="toggle">
+    <div class="container">
+        <div class="left">
+            <div class="login-form">
+                <h2>Login</h2>
+                <div class="input-box">
+                    <label for="email">Email</label>
+                    <input type="email" placeholder="Enter your Email">
+                </div>
+                <div class="input-box">
+                    <label for="password">Password</label>
+                    <input type="password" placeholder="Enter your Password">
+                </div>
+                <button class="btn">Login</button>
+                <p class="toggle-text">
+                    I don't have an account <label for="toggle">Sign Up</label>
+                </p>
+            </div>
+            <div class="register-form">
+                <h1>Register</h1>
+                <div class="input-box">
+                    <label for="username">Username</label>
+                    <input type="text" placeholder="Enter your Username">
+                </div>
+                <div class="input-box">
+                    <label for="email">Email</label>
+                    <input type="email" placeholder="Enter your Email">
+                </div>
+                <div class="input-box">
+                    <label for="password">Password</label>
+                    <input type="password" placeholder="Enter your Password">
+                </div>
+                <button class="btn">Register</button>
+                <p class="toggle-text">Already have an account? <label for="toggle">Login</label>
+                </p>
+            </div>
+        </div>
+        <div class="right">
+            <div class="right-container">
+                <h1>WELCOME SA WEBSITE <br>NG MGA POGI</h1>
+                <p>To keep yummy and handsome please login with your personal info</p>
+            </div>
+        </div>
+</body>
+
+</html>
