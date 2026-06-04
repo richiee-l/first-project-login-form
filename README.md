@@ -1,4 +1,7 @@
-# first-project-login-form
-just doin some basic fundamentals
-2nd day learning in coding
-html + css work
+# 🤖 First Project HTML & CSS Login Form
+
+Just doin some basic fundamentals in html and css, also my first coding hehe
+
+You can check my login form here: [index.html](./index.html)
+
+## 
